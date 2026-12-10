@@ -8,7 +8,7 @@
 
 **Cách nhanh nhất: trong app.** Mở CaliPath → tab **Hồ sơ** → kéo xuống cuối → **Xoá tài khoản** → **Xoá vĩnh viễn**. Tài khoản và mọi dữ liệu bị xoá ngay.
 
-**Không còn app?** Gửi email tới **vanpnhubt@gmail.com** với tiêu đề "Xoá tài khoản CaliPath", ghi địa chỉ Google bạn đã dùng để lưu tài khoản trong CaliPath. Chúng tôi xoá trong vòng 30 ngày và trả lời khi đã xoá xong.
+**Không còn app?** Gửi email tới **support.vanpn@gmail.com** với tiêu đề "Xoá tài khoản CaliPath", ghi địa chỉ Google bạn đã dùng để lưu tài khoản trong CaliPath. Chúng tôi xoá trong vòng 30 ngày và trả lời khi đã xoá xong.
 
 Tài khoản chưa từng lưu bằng Google thì chỉ gắn với máy đó. Hãy xoá trong app, hoặc gỡ app: dữ liệu trên máy mất ngay, dữ liệu trên server không còn ai đăng nhập vào được.
 
@@ -29,7 +29,7 @@ Tài khoản chưa từng lưu bằng Google thì chỉ gắn với máy đó. H
 
 **Quickest: in the app.** Open CaliPath → **Profile** tab → scroll to the end → **Delete account** → **Delete for good**. Your account and all its data are deleted right away.
 
-**No longer have the app?** Email **vanpnhubt@gmail.com** with the subject "Delete my CaliPath account" and the Google address you used to save your account in CaliPath. We delete it within 30 days and reply when it is done.
+**No longer have the app?** Email **support.vanpn@gmail.com** with the subject "Delete my CaliPath account" and the Google address you used to save your account in CaliPath. We delete it within 30 days and reply when it is done.
 
 An account never saved with Google belongs only to that phone. Delete it in the app, or uninstall the app: the data on the phone is gone at once, and nobody can sign in to the data on the server any more.
 
